@@ -12,6 +12,7 @@
 [![Project Page](https://img.shields.io/badge/Project-Page-2a78d6.svg)](https://ziwaa-se.github.io/CCVFM/)
 [![arXiv](https://img.shields.io/badge/arXiv-2605.12951-b31b1b.svg)](https://arxiv.org/abs/2605.12951)
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-4b44ce.svg)](https://arxiv.org/abs/2605.12951)
+[![Poster](https://img.shields.io/badge/Poster-NeurIPS%202026-cfb991.svg)](https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154272.png)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.5%2B-ee4c2c)
